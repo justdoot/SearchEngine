@@ -1,0 +1,11 @@
+[package]
+name = "search"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+xml-rs = "1.0.0"
+
+[[bin]]
+name = "search"
+path = "main.rs"
